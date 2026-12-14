@@ -11,33 +11,33 @@ plan del taller
 - [3] ensamblaje de reproductores
 - [3] paisaje participativo y gestos
 
-> compromiso ontológico realista (De Landa 2024)
+> compromiso ontológico realista ([De Landa 2024](biblio/delanda-2024-ciencia-intensiva.pdf))
 
-genealogía del arte sonoro, más allá de la tensión con la música (como la propia práctica), encontrar fisuras, brechas, recovecos > tensión presente en "música mapuche" (Pérez de Arce 2007)
+genealogía del arte sonoro, más allá de la tensión con la música (como la propia práctica), encontrar fisuras, brechas, recovecos > tensión presente en "música mapuche" ([Pérez de Arce 2007](biblio/perezdearce-musica-mapuche.pdf))
 
 ## ruido (en el arte sonoro)
 
-![arte de los ruidos](./img/arteruidos.png)
+![arte de los ruidos](./img/arteruidos-small.png)
 
->La vida antigua fue toda silencio. En el siglo diecinueve, con la invención de las máquinas, nació el Ruido. Hoy, el Ruido triunfa y domina soberano sobre la sensibilidad de los hombres. Durante muchos siglos, la vida se desarrolló en silencio o, a lo sumo, en sordina. Los ruidos más fuertes que interrumpían este silencio no eran ni intensos, ni prolongados, ni variados. Ya que, exceptuando los movimientos telúricos, los huracanes, las tempestades, los aludes y las cascadas, la naturaleza es silenciosa. (Russolo 1998, 7)
+>La vida antigua fue toda silencio. En el siglo diecinueve, con la invención de las máquinas, nació el Ruido. Hoy, el Ruido triunfa y domina soberano sobre la sensibilidad de los hombres. Durante muchos siglos, la vida se desarrolló en silencio o, a lo sumo, en sordina. Los ruidos más fuertes que interrumpían este silencio no eran ni intensos, ni prolongados, ni variados. Ya que, exceptuando los movimientos telúricos, los huracanes, las tempestades, los aludes y las cascadas, la naturaleza es silenciosa. ([Russolo 1998, 7](biblio/russolo-1998-arte-de-los-ruidos.pdf))
 
 ## paisaje sonoro
 
-![portada pa](./img/paisajesonor.png)
+![portada pa](./img/paisajesonor-small.png)
 
->Nuevos métodos para educar al público en lo referente a la importancia del sonido medioambiental tendrán que ser concebidos. La cuestión última será la siguiente: ¿es el paisaje sonoro del mundo una composición indeterminada que no controlamos o somos nosotros sus compositores e intérpretes, los responsables de dotarlo de forma y belleza? (Schafer 2013, 21)
+>Nuevos métodos para educar al público en lo referente a la importancia del sonido medioambiental tendrán que ser concebidos. La cuestión última será la siguiente: ¿es el paisaje sonoro del mundo una composición indeterminada que no controlamos o somos nosotros sus compositores e intérpretes, los responsables de dotarlo de forma y belleza? ([Schafer 2013, 21](biblio/schafer-2013-paisaje-sonoro.pdf))
 
 ## perspectiva
 
 ![hombres renacentistas](./img/renacentistas.jpg)
 
->Abraham Bosse, Les Perspecteurs, 1647–1648, grabado. En Manière universelle de M. Desargues, pour pratiquer la perspective par petit-pied, comme le géométral (París: Pierre Des-Hayes, 1648), lámina 2. Biblioteca Nazionale Centrale di Roma. Reproducido también en McLuhan y Fiore (2020, 69).
+>Abraham Bosse, Les Perspecteurs, 1647–1648, grabado. En Manière universelle de M. Desargues, pour pratiquer la perspective par petit-pied, comme le géométral (París: Pierre Des-Hayes, 1648), lámina 2. Biblioteca Nazionale Centrale di Roma. Reproducido también en [McLuhan y Fiore (2020, 69)](biblio/McLuhan_Marshall_Fiore_Quentin_El_medio_es_el_masaje_Un_inventario_de_efectos.pdf).
 
 ## otra ontología del ruido
 
 ![sonic flux](./img/sonicflux.png)
 
-> el ruido no es una acumulación lineal de señales (lo que subordinaría lo primero a lo segundo). Más bien, el ruido es el conjunto de fuerzas sonoras intensivas que son capaces de entrar en un campo diferencial de relaciones unas con otras de modo que supera el umbral de la audibilidad y deviene actualizado en señal (Cox 2018, 118; traducción propia).
+> el ruido no es una acumulación lineal de señales (lo que subordinaría lo primero a lo segundo). Más bien, el ruido es el conjunto de fuerzas sonoras intensivas que son capaces de entrar en un campo diferencial de relaciones unas con otras de modo que supera el umbral de la audibilidad y deviene actualizado en señal ([Cox 2018, 118](biblio/cox-2018-sonic-flux.pdf); traducción propia).
 
 ## enredamiento
 
@@ -45,17 +45,17 @@ genealogía del arte sonoro, más allá de la tensión con la música (como la p
 
 En particular, |o que se le ocurrió a Stern es que utilizando un dispositivo específico de imanes se podrían mostrar, en teoría, las orientaciones discretas de los planos de los electrones orbitadores, aprovechando sus diferentes alineaciones con el campo externo para separar los electrones." (260) 
 
->Esquema del experimento Stem-Gerlach. Ilustración de Nicolle Rager Fuller para este libro. (Barad 2026, 261).
+>Esquema del experimento Stem-Gerlach. Ilustración de Nicolle Rager Fuller para este libro. ([Barad 2026, 261](biblio/barad-2026-encontrarse.pdf)).
 
 ![experimento y cigarro](./img/cigarro.png)
 
->Una repetición mejorada del esquema del experimento de Sterm-Gerlach, revisado para dar cuenta con mayor precisión dela naturaleza del aparato, Este esquema incluye la contribución agencia crucial del cigarro: La reproducibilidad del experimento depende de la presencia del cigarro. No cualquier cigarro sirve: el alto contenido en azufre de un puro barato es crucial. La clase, el nacionalismo, el género y la política nacionalista, entre otras variables, forman parte de este aparato -lo que no quiere decir que todos los factores relevantes figuren de la misma manera o con el mismo peso-. Ilustración de Nicolle Rager Fuller para este libro. (Barad 2026, 263)
+>Una repetición mejorada del esquema del experimento de Sterm-Gerlach, revisado para dar cuenta con mayor precisión dela naturaleza del aparato, Este esquema incluye la contribución agencia crucial del cigarro: La reproducibilidad del experimento depende de la presencia del cigarro. No cualquier cigarro sirve: el alto contenido en azufre de un puro barato es crucial. La clase, el nacionalismo, el género y la política nacionalista, entre otras variables, forman parte de este aparato -lo que no quiere decir que todos los factores relevantes figuren de la misma manera o con el mismo peso-. Ilustración de Nicolle Rager Fuller para este libro. ([Barad 2026, 263](biblio/barad-2026-encontrarse.pdf))
 
 ## pensamiento difractivo
 
 ![esquema de difracciones](./img/difractivo.png)
 
-> (Barad 2026, 128)
+> ([Barad 2026, 128](biblio/barad-2026-encontrarse.pdf))
 
 ## conceptos baradianos
 
