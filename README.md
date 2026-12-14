@@ -1,0 +1,84 @@
+# realismo sónico
+
+## vórtice - el cine como materia que flota (dic 2026)
+
+plan del taller
+
+- [1] discusión sobre el sonido, ruido, la escucha, los materiales y el hacer y su relación con el concepto de Naturaleza (en toda proposición se filtra una metafísica)
+- [2] modos de abordar la escucha
+- [2]ejercicios de escucha 
+- [2]técnicas de edición basadas en cinta
+- [3]ensamblaje de reproductores
+- [3]paisaje participativo y gestos
+
+> compromiso ontológico realista (De Landa 2024)
+
+genealogía del arte sonoro, más allá de la tensión con la música (como la propia práctica), encontrar fisuras, brechas, recovecos > tensión presente en "música mapuche" (Pérez de Arce 2007)
+
+## ruido (en el arte sonoro)
+
+![arte de los ruidos](./img/arteruidos.png)
+
+>La vida antigua fue toda silencio. En el siglo diecinueve, con la invención de las máquinas, nació el Ruido. Hoy, el Ruido triunfa y domina soberano sobre la sensibilidad de los hombres. Durante muchos siglos, la vida se desarrolló en silencio o, a lo sumo, en sordina. Los ruidos más fuertes que interrumpían este silencio no eran ni intensos, ni prolongados, ni variados. Ya que, exceptuando los movimientos telúricos, los huracanes, las tempestades, los aludes y las cascadas, la naturaleza es silenciosa. (Russolo 1998, 7)
+
+## paisaje sonoro
+
+![portada pa](./img/paisajesonor.png)
+
+>Nuevos métodos para educar al público en lo referente a la importancia del sonido medioambiental tendrán que ser concebidos. La cuestión última será la siguiente: ¿es el paisaje sonoro del mundo una composición indeterminada que no controlamos o somos nosotros sus compositores e intérpretes, los responsables de dotarlo de forma y belleza? (Schafer 2013, 21)
+
+## perspectiva
+
+![hombres renacentistas](./img/renacentistas.jpg)
+
+>Abraham Bosse, Les Perspecteurs, 1647–1648, grabado. En Manière universelle de M. Desargues, pour pratiquer la perspective par petit-pied, comme le géométral (París: Pierre Des-Hayes, 1648), lámina 2. Biblioteca Nazionale Centrale di Roma. Reproducido también en McLuhan y Fiore (2020, 69).
+
+## otra ontología del ruido
+
+![sonic flux](./img/sonicflux.png)
+
+> el ruido no es una acumulación lineal de señales (lo que subordinaría lo primero a lo segundo). Más bien, el ruido es el conjunto de fuerzas sonoras intensivas que son capaces de entrar en un campo diferencial de relaciones unas con otras de modo que supera el umbral de la audibilidad y deviene actualizado en señal (Cox 2018, 118; traducción propia).
+
+## enredamiento
+
+![experimento Stern-Gerlach](./img/experimento.png)
+
+En particular, |o que se le ocurrió a Stern es que utilizando un dispositivo específico de imanes se podrían mostrar, en teoría, las orientaciones discretas de los planos de los electrones orbitadores, aprovechando sus diferentes alineaciones con el campo externo para separar los electrones." (260) 
+
+>Esquema del experimento Stem-Gerlach. Ilustración de Nicolle Rager Fuller para este libro. (Barad 2026, 261).
+
+![experimento y cigarro](./img/cigarro.png)
+
+>Una repetición mejorada del esquema del experimento de Sterm-Gerlach, revisado para dar cuenta con mayor precisión dela naturaleza del aparato, Este esquema incluye la contribución agencia crucial del cigarro: La reproducibilidad del experimento depende de la presencia del cigarro. No cualquier cigarro sirve: el alto contenido en azufre de un puro barato es crucial. La clase, el nacionalismo, el género y la política nacionalista, entre otras variables, forman parte de este aparato -lo que no quiere decir que todos los factores relevantes figuren de la misma manera o con el mismo peso-. Ilustración de Nicolle Rager Fuller para este libro. (Barad 2026, 263)
+
+## pensamiento difractivo
+
+![esquema de difracciones](./img/difractivo.png)
+
+> (Barad 2026, 128)
+
+## conceptos baradianos
+
+lo real emerge de lo posible
+
+intra-acción por sobre interacción [las relaciones preexisten a los entes]
+
+abandono del pensamiento reflexivo (separado, mimético) por el difractivo 
+
+preexistencia de los fenómenos a las entidades
+
+
+## bibliografía
+
+Barad, Karen. 2026. *Encontrarse con el universo a medio camino: la física cuántica y los enredamientos de materia y significado*. Traducido por Tomás Flores, Carolina Moreira, Daniela Céspedes, Joaquín Morales, Claudia Cáceres, Tamara Ojeda y Fernanda Zúñiga. Occursus. Ciudad Autónoma de Buenos Aires; Santiago: Editorial Cactus; Colectivo Pliegue.
+
+De Landa, Manuel. 2024. *Ciencia intensiva y filosofía virtual*. Traducido por Pablo Veas Orellana. 1.ª ed. Ciudad Autónoma de Buenos Aires: Tinta Limón; Hiperstición.
+
+McLuhan, Marshall, y Quentin Fiore. 2020. *El medio es el masaje*. Traducido por León Mirlas. Barcelona: Paidós.
+
+Pérez de Arce, José. 2007. *Música mapuche*. 1.ª ed. Santiago, Chile: Ocholibros; Revista Musical Chilena.
+
+Russolo, Luigi. 1998. *El arte de los ruidos*. Traducido por Olga Alas y Leopoldo Alas. Cuenca: Centro de Creación Experimental.
+
+Schafer, R. Murray. 2013. *El paisaje sonoro y la afinación del mundo*. Traducido por Vanesa G. Cazorla. Barcelona: Intermedio.
+
