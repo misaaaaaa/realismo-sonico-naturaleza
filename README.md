@@ -76,6 +76,8 @@ Cox, Christoph. 2018. *Sonic Flux: Sound, Art, and Metaphysics*. Chicago: Univer
 
 De Landa, Manuel. 2024. *Ciencia intensiva y filosofía virtual*. Traducido por Pablo Veas Orellana. 1.ª ed. Ciudad Autónoma de Buenos Aires: Tinta Limón; Hiperstición.
 
+Ingold, Tim. 2007. «Contra el paisaje sonoro». En *Autumn Leaves: Sound and the Environment in Artistic Practice*, editado por Angus Carlyle, 10–13. París: Double Entendre.
+
 McLuhan, Marshall, y Quentin Fiore. 2020. *El medio es el masaje*. Traducido por León Mirlas. Barcelona: Paidós.
 
 Pérez de Arce, José. 2007. *Música mapuche*. 1.ª ed. Santiago, Chile: Ocholibros; Revista Musical Chilena.
