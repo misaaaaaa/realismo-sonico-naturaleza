@@ -72,6 +72,8 @@ preexistencia de los fenómenos a las entidades
 
 Barad, Karen. 2026. *Encontrarse con el universo a medio camino: la física cuántica y los enredamientos de materia y significado*. Traducido por Tomás Flores, Carolina Moreira, Daniela Céspedes, Joaquín Morales, Claudia Cáceres, Tamara Ojeda y Fernanda Zúñiga. Occursus. Ciudad Autónoma de Buenos Aires; Santiago: Editorial Cactus; Colectivo Pliegue.
 
+Cox, Christoph. 2018. *Sonic Flux: Sound, Art, and Metaphysics*. Chicago: University of Chicago Press.
+
 De Landa, Manuel. 2024. *Ciencia intensiva y filosofía virtual*. Traducido por Pablo Veas Orellana. 1.ª ed. Ciudad Autónoma de Buenos Aires: Tinta Limón; Hiperstición.
 
 McLuhan, Marshall, y Quentin Fiore. 2020. *El medio es el masaje*. Traducido por León Mirlas. Barcelona: Paidós.
