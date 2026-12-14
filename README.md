@@ -70,19 +70,19 @@ preexistencia de los fenómenos a las entidades
 
 ## bibliografía
 
-Barad, Karen. 2026. *Encontrarse con el universo a medio camino: la física cuántica y los enredamientos de materia y significado*. Traducido por Tomás Flores, Carolina Moreira, Daniela Céspedes, Joaquín Morales, Claudia Cáceres, Tamara Ojeda y Fernanda Zúñiga. Occursus. Ciudad Autónoma de Buenos Aires; Santiago: Editorial Cactus; Colectivo Pliegue.
+Barad, Karen. 2026. *Encontrarse con el universo a medio camino: la física cuántica y los enredamientos de materia y significado*. Traducido por Tomás Flores, Carolina Moreira, Daniela Céspedes, Joaquín Morales, Claudia Cáceres, Tamara Ojeda y Fernanda Zúñiga. Occursus. Ciudad Autónoma de Buenos Aires; Santiago: Editorial Cactus; Colectivo Pliegue. [[PDF]](biblio/barad-2026-encontrarse.pdf)
 
-Cox, Christoph. 2018. *Sonic Flux: Sound, Art, and Metaphysics*. Chicago: University of Chicago Press.
+Cox, Christoph. 2018. *Sonic Flux: Sound, Art, and Metaphysics*. Chicago: University of Chicago Press. [[PDF]](biblio/cox-2018-sonic-flux.pdf)
 
-De Landa, Manuel. 2024. *Ciencia intensiva y filosofía virtual*. Traducido por Pablo Veas Orellana. 1.ª ed. Ciudad Autónoma de Buenos Aires: Tinta Limón; Hiperstición.
+De Landa, Manuel. 2024. *Ciencia intensiva y filosofía virtual*. Traducido por Pablo Veas Orellana. 1.ª ed. Ciudad Autónoma de Buenos Aires: Tinta Limón; Hiperstición. [[PDF]](biblio/delanda-2024-ciencia-intensiva.pdf)
 
-Ingold, Tim. 2007. «Contra el paisaje sonoro». Traducido por Nicolás Carrasco. *Et-música*. <https://et-musica.cl/en/tim-ingold-contra-el-paisaje-sonoro/>. Publicado originalmente como «Against Soundscape», en *Autumn Leaves: Sound and the Environment in Artistic Practice*, editado por Angus Carlyle, 10–13. París: Double Entendre, 2007.
+Ingold, Tim. 2007. «Contra el paisaje sonoro». Traducido por Nicolás Carrasco. *Et-música*. <https://et-musica.cl/en/tim-ingold-contra-el-paisaje-sonoro/>. Publicado originalmente como «Against Soundscape», en *Autumn Leaves: Sound and the Environment in Artistic Practice*, editado por Angus Carlyle, 10–13. París: Double Entendre, 2007. [[PDF]](biblio/ingold-2007-contra-el-paisaje-sonoro.pdf)
 
-McLuhan, Marshall, y Quentin Fiore. 2020. *El medio es el masaje*. Traducido por León Mirlas. Barcelona: Paidós.
+McLuhan, Marshall, y Quentin Fiore. 2020. *El medio es el masaje*. Traducido por León Mirlas. Barcelona: Paidós. [[PDF]](biblio/McLuhan_Marshall_Fiore_Quentin_El_medio_es_el_masaje_Un_inventario_de_efectos.pdf)
 
-Pérez de Arce, José. 2007. *Música mapuche*. 1.ª ed. Santiago, Chile: Ocholibros; Revista Musical Chilena.
+Pérez de Arce, José. 2007. *Música mapuche*. 1.ª ed. Santiago, Chile: Ocholibros; Revista Musical Chilena. [[PDF]](biblio/perezdearce-musica-mapuche.pdf)
 
-Russolo, Luigi. 1998. *El arte de los ruidos*. Traducido por Olga Alas y Leopoldo Alas. Cuenca: Centro de Creación Experimental.
+Russolo, Luigi. 1998. *El arte de los ruidos*. Traducido por Olga Alas y Leopoldo Alas. Cuenca: Centro de Creación Experimental. [[PDF]](biblio/russolo-1998-arte-de-los-ruidos.pdf)
 
-Schafer, R. Murray. 2013. *El paisaje sonoro y la afinación del mundo*. Traducido por Vanesa G. Cazorla. Barcelona: Intermedio.
+Schafer, R. Murray. 2013. *El paisaje sonoro y la afinación del mundo*. Traducido por Vanesa G. Cazorla. Barcelona: Intermedio. [[PDF]](biblio/schafer-2013-paisaje-sonoro.pdf)
 
