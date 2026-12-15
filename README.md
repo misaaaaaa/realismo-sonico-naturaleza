@@ -117,3 +117,12 @@ Russolo, Luigi. 1998. *El arte de los ruidos*. Traducido por Olga Alas y Leopold
 
 Schafer, R. Murray. 2013. *El paisaje sonoro y la afinación del mundo*. Traducido por Vanesa G. Cazorla. Barcelona: Intermedio. [[PDF]](biblio/schafer-2013-paisaje-sonoro.pdf)
 
+___
+
+bernie krause the great animal orchestra
+
+en contra de la naturaleza lorraine daston
+
+despret habitar como un pájaro
+
+el ruido y la furia / el sonido y la furia
