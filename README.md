@@ -117,12 +117,16 @@ Russolo, Luigi. 1998. *El arte de los ruidos*. Traducido por Olga Alas y Leopold
 
 Schafer, R. Murray. 2013. *El paisaje sonoro y la afinación del mundo*. Traducido por Vanesa G. Cazorla. Barcelona: Intermedio. [[PDF]](biblio/schafer-2013-paisaje-sonoro.pdf)
 
-___
+## bibliografía complementaria
 
-bernie krause the great animal orchestra
+Daston, Lorraine. 2020. *Contra la naturaleza*. Traducido por Ricardo García Pérez. Barcelona: Herder. [[EPUB]](biblio/complementaria/daston-2020-contra-la-naturaleza.epub)
 
-en contra de la naturaleza lorraine daston
+De Landa, Manuel. 2017. *Mil años de historia no lineal*. Traducido por Carlos De Landa. 2.ª ed. Barcelona: Gedisa. [[PDF]](biblio/complementaria/delanda-mil-anos-de-historia-no-lineal.pdf)
 
-despret habitar como un pájaro
+Despret, Vinciane. 2024. *Habitar como un pájaro: modos de hacer y de pensar los territorios*. Traducido por Sebastián Puente. Occursus. Buenos Aires: Editorial Cactus. [[PDF]](biblio/complementaria/despret-2024-habitar-como-un-pajaro.pdf)
 
-el ruido y la furia / el sonido y la furia
+Flusser, Vilém. 1994. *Los gestos: fenomenología y comunicación*. Traducido por Claudio Gancho. Barcelona: Herder. [[PDF]](biblio/complementaria/flusser-1994-los-gestos.pdf)
+
+Haudricourt, André-Georges. 2019. *El cultivo de los gestos: entre plantas, animales y humanos*. Con «Hacer mundos con gestos», de Marie Bardet. Traducido por Pablo Ires. Pequeña Biblioteca Sensible. Buenos Aires: Editorial Cactus. [[PDF]](biblio/complementaria/haudricourt-2019-el-cultivo-de-los-gestos.pdf)
+
+Krause, Bernie. 2013. *The Great Animal Orchestra: Finding the Origins of Music in the World's Wild Places*. Nueva York: Back Bay Books. [[PDF]](biblio/complementaria/krause-2013-great-animal-orchestra.pdf)
