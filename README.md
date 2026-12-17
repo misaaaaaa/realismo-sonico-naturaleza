@@ -215,3 +215,5 @@ Flusser, Vilém. 1994. *Los gestos: fenomenología y comunicación*. Traducido p
 Haudricourt, André-Georges. 2019. *El cultivo de los gestos: entre plantas, animales y humanos*. Con «Hacer mundos con gestos», de Marie Bardet. Traducido por Pablo Ires. Pequeña Biblioteca Sensible. Buenos Aires: Editorial Cactus. [[PDF]](biblio/complementaria/haudricourt-2019-el-cultivo-de-los-gestos.pdf)
 
 Krause, Bernie. 2013. *The Great Animal Orchestra: Finding the Origins of Music in the World's Wild Places*. Nueva York: Back Bay Books. [[PDF]](biblio/complementaria/krause-2013-great-animal-orchestra.pdf)
+
+Morton, Timothy. 2018. *El pensamiento ecológico*. Traducido por Fernando Borrajo. Barcelona: Paidós. [[PDF]](biblio/complementaria/mortonEl_pensamiento_ecologico_Timothy_Morton.pdf)
