@@ -93,7 +93,15 @@ La naturaleza como multiplicidad vivaz
 
 <https://misaa.cc/projects/llluviametropolitana.html>
 
-## sesión 2
+## sesión 2 (18 dic)
+
+![asuar](./img/asuar.png)
+
+Recomendación (gracias Fa)
+
+1. Escuchar primer track del álbum "El computador virtuoso" <https://youtu.be/enB-81LOJUQ?t=64>
+
+2. Documental por Carlos Lertora <https://youtu.be/sJ9EZWBZee8?t=1694>
 
 ### los libros (y las grabaciones) no hablan
 
@@ -101,7 +109,12 @@ La naturaleza como multiplicidad vivaz
 
 > El dios egipcio Theut creó la escritura y fue a presentársela a un rey llamado Thamus. Así dijo: “este conocimiento, oh rey, hará más sabios a los egipcios y más memoriosos, pues se ha inventado como un fármacon de la memoria y la sabiduría” (274e). Eso no es un fármacon —precisa el rey—, es un simple recordatorio que aparenta sabiduría. “Parecerá que [los alumnos] tienen muchos conocimientos, siendo, al contrario, en la mayoría de los casos, totalmente ignorantes, y difíciles, además, de tratar porque han acabado por convertirse en sabios aparentes en lugar de sabios de verdad” (275b).
 
+![fedro](./img/fedro.png)
+
 <https://sombrerodelbuho.home.blog/2021/03/15/el-fedro-y-la-farmacia-de-platon-ejercicio-de-lectura-escritura-parte-1/>
+
+> Platón. «Fedro». En Diálogos III: Fedón, Banquete, Fedro, traducido por Emilio Lledó Íñigo. Biblioteca Clásica Gredos 93. Gredos, 1986.
+
 
 #### atawallpa
 
@@ -193,6 +206,8 @@ Oliveros, Pauline. 2013. *Anthology of Text Scores*. Editado por Samuel Golter y
 Oliveros, Pauline. 2019. *Deep Listening: una práctica para la composición sonora*. Traducido por Alan Courtis y Juan Pablo Martese. Dobra Muzyka. Ciudad Autónoma de Buenos Aires: Dobra Robota. [[PDF]](biblio/oliveros-2019-deep-listening.pdf)
 
 Pérez de Arce, José. 2007. *Música mapuche*. 1.ª ed. Santiago, Chile: Ocholibros; Revista Musical Chilena. [[PDF]](biblio/perezdearce-musica-mapuche.pdf)
+
+Platón. 1986. «Fedro». En *Diálogos III: Fedón, Banquete, Fedro*, 289–413. Traducido por Emilio Lledó Íñigo. Biblioteca Clásica Gredos 93. Madrid: Gredos. El PDF corresponde a otra edición: *Obras completas*, editadas por Patricio de Azcárate, tomo 2. Madrid, 1871. [[PDF]](biblio/fedro.pdf)
 
 Russolo, Luigi. 1998. *El arte de los ruidos*. Traducido por Olga Alas y Leopoldo Alas. Cuenca: Centro de Creación Experimental. [[PDF]](biblio/russolo-1998-arte-de-los-ruidos.pdf)
 
