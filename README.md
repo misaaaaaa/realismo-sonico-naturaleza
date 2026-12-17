@@ -95,6 +95,16 @@ La naturaleza como multiplicidad vivaz
 
 ## sesión 2 (18 dic)
 
+### notas pendientes
+
+> Tal vez la única forma de echar luz sobre el arte es dejarlo tomar altura e irse tan lejos de su lugar original en el mundo de manera que pueda coincidir con el universo entero.
+>
+>—Graham Harman, “La estética como cosmología” (2003) 
+
+- eufemizar, metaforear, evitar la cristalización (haraway en cristales, tejidos y campos)
+
+- ética con la naturaleza en "el pensamiento ecológico" (Morton)
+
 ![asuar](./img/asuar.png)
 
 Recomendación (gracias Fa)
