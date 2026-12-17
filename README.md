@@ -93,6 +93,77 @@ La naturaleza como multiplicidad vivaz
 
 <https://misaa.cc/projects/llluviametropolitana.html>
 
+## sesión 2
+
+### los libros (y las grabaciones) no hablan
+
+#### fedro
+
+> El dios egipcio Theut creó la escritura y fue a presentársela a un rey llamado Thamus. Así dijo: “este conocimiento, oh rey, hará más sabios a los egipcios y más memoriosos, pues se ha inventado como un fármacon de la memoria y la sabiduría” (274e). Eso no es un fármacon —precisa el rey—, es un simple recordatorio que aparenta sabiduría. “Parecerá que [los alumnos] tienen muchos conocimientos, siendo, al contrario, en la mayoría de los casos, totalmente ignorantes, y difíciles, además, de tratar porque han acabado por convertirse en sabios aparentes en lugar de sabios de verdad” (275b).
+
+<https://sombrerodelbuho.home.blog/2021/03/15/el-fedro-y-la-farmacia-de-platon-ejercicio-de-lectura-escritura-parte-1/>
+
+#### atawallpa
+
+![attawalpa](./img/atawallpa.jpg)
+
+![cita-agustin](./img/cita-agustin.png)
+
+> Mac Cormack, Sabine G. «Atahualpa y el libro». Revista de Indias 48, n.º 184 (1988): 693-714. https://doi.org/10.3989/revindias.1988.i184.693.
+
+### escuchas
+
+#### pierre schaeffer
+
+Pierre Schaeffer - Etude aux objets Part 1-5 (1959)
+
+<https://www.youtube.com/watch?v=UQ7BZlV_0zQ>
+
+Método fenomenológico
+
+![objeto sonoro](./img/obj-sonoro.png)
+
+![pierre schaeffer](./img/schafer.png)
+
+>Schaeffer, Pierre. Tratado de los objetos musicales. 1.ª ed. Traducido por Araceli Cabezón de Diego. Alianza, 2003.
+
+#### giro aural
+
+![ana lidia domínguez](./img/analidia.png)
+
+La escucha, como cualquier actividad humana, es un fenómeno encarnado, situado y mediado: “encarnado” porque apela al cuerpo de un sujeto sensible, “situado” porque nos remite a un sujeto social que configura su escucha desde diversas posiciones, y “mediado” porque se trata de una actividad condicionada por una diversidad de circunstancias de índole fisiológica, simbólica, tecnológica y contextual.
+
+> Domínguez Ruiz, Ana Lidia. «El oído: un sentido, múltiples escuchas. Presentación del dossier Modos de escucha». El Oído Pensante 7, n.º 2 (2019): 92-110.
+
+#### ejercicios de escucha
+
+![rinoceronte en el aula](./img/rinoceronte-aula.png)
+
+> Schafer, R. Murray. El rinoceronte en el aula. Traducido por Ricardo de Gainza. Ricordi Americana, 1984.
+
+![pauline oliveros](./img/oliveros.png)
+
+EAR PIECE (1998)
+
+1. ¿Estás escuchando ahora?
+2. ¿Estás escuchando lo que estás oyendo?
+3. ¿Estás oyendo mientras escuchas?
+4. ¿Estás escuchando mientras oyes?
+5. ¿Recuerdas el último sonido que escuchaste antes de esta pregunta?
+6. ¿Qué escucharás en el futuro próximo?
+7. ¿Puedes escuchar ahora, y también escuchar a tu memoria recordando un viejo sonido?
+8. ¿Qué genera que escuches?
+9. ¿Te escuchas en tu vida cotidiana?
+10. ¿Tus oídos están sanos?
+11. ¿Si pudieras escuchar cualquier sonido, cuál sería?
+12. ¿Estás escuchando a los sonidos ahora, o solo oyéndoles?
+13. ¿Qué sonido es el más significativo para ti?
+
+![oliveros partitura](./img/oliveros-partitura.png)
+
+> Oliveros, Pauline. Anthology of Text Scores. Editado por Samuel Golter y Lawton Hall. With Brian Pertl. Deep Listening Publications, 2013.
+
+
 ![onomatopeias](https://www.clubsonorodeportivo.cl/aproximaciones-subacuaticas/img/proyecto/sesiones(creditos-sebastian-arriagada)/DSCF2993.webp)
 
 Publicación "onomatopeias" [PDF](./biblio/onomatopeias_2026-1.pdf)
@@ -103,17 +174,31 @@ Publicación "onomatopeias" [PDF](./biblio/onomatopeias_2026-1.pdf)
 
 Barad, Karen. 2026. *Encontrarse con el universo a medio camino: la física cuántica y los enredamientos de materia y significado*. Traducido por Tomás Flores, Carolina Moreira, Daniela Céspedes, Joaquín Morales, Claudia Cáceres, Tamara Ojeda y Fernanda Zúñiga. Occursus. Ciudad Autónoma de Buenos Aires; Santiago: Editorial Cactus; Colectivo Pliegue. [[PDF]](biblio/barad-2026-encontrarse.pdf)
 
+Club Sonoro Deportivo, Fernanda Fábrega Rubio y Pamela Ipinza. 2026. *Onomatopeias*. 1.ª ed. Santiago de Chile: Club Sonoro Deportivo. [[PDF]](biblio/onomatopeias_2026-1.pdf)
+
 Cox, Christoph. 2018. *Sonic Flux: Sound, Art, and Metaphysics*. Chicago: University of Chicago Press. [[PDF]](biblio/cox-2018-sonic-flux.pdf)
 
 De Landa, Manuel. 2024. *Ciencia intensiva y filosofía virtual*. Traducido por Pablo Veas Orellana. 1.ª ed. Ciudad Autónoma de Buenos Aires: Tinta Limón; Hiperstición. [[PDF]](biblio/delanda-2024-ciencia-intensiva.pdf)
 
+Domínguez Ruiz, Ana Lidia M. 2019. «El oído: un sentido, múltiples escuchas. Presentación del dosier Modos de escucha». *El oído pensante* 7 (2): 92–110. [[PDF]](biblio/dominguez-Dialnet-ElOido-7050979.pdf)
+
 Ingold, Tim. 2007. «Contra el paisaje sonoro». Traducido por Nicolás Carrasco. *Et-música*. <https://et-musica.cl/en/tim-ingold-contra-el-paisaje-sonoro/>. Publicado originalmente como «Against Soundscape», en *Autumn Leaves: Sound and the Environment in Artistic Practice*, editado por Angus Carlyle, 10–13. París: Double Entendre, 2007. [[PDF]](biblio/ingold-2007-contra-el-paisaje-sonoro.pdf)
 
+Mac Cormack, Sabine G. 1988. «Atahualpa y el libro». *Revista de Indias* 48 (184): 693–714. <https://doi.org/10.3989/revindias.1988.i184.693>. [[PDF]](biblio/atahualpa-yellibro.pdf)
+
 McLuhan, Marshall, y Quentin Fiore. 2020. *El medio es el masaje*. Traducido por León Mirlas. Barcelona: Paidós. [[PDF]](biblio/McLuhan_Marshall_Fiore_Quentin_El_medio_es_el_masaje_Un_inventario_de_efectos.pdf)
+
+Oliveros, Pauline. 2013. *Anthology of Text Scores*. Editado por Samuel Golter y Lawton Hall. Prólogo de Brian Pertl. Kingston, NY: Deep Listening Publications. [[PDF]](biblio/oliveros-2013-anthology-of-text-scores.pdf)
+
+Oliveros, Pauline. 2019. *Deep Listening: una práctica para la composición sonora*. Traducido por Alan Courtis y Juan Pablo Martese. Dobra Muzyka. Ciudad Autónoma de Buenos Aires: Dobra Robota. [[PDF]](biblio/oliveros-2019-deep-listening.pdf)
 
 Pérez de Arce, José. 2007. *Música mapuche*. 1.ª ed. Santiago, Chile: Ocholibros; Revista Musical Chilena. [[PDF]](biblio/perezdearce-musica-mapuche.pdf)
 
 Russolo, Luigi. 1998. *El arte de los ruidos*. Traducido por Olga Alas y Leopoldo Alas. Cuenca: Centro de Creación Experimental. [[PDF]](biblio/russolo-1998-arte-de-los-ruidos.pdf)
+
+Schaeffer, Pierre. 2003. *Tratado de los objetos musicales*. Traducido por Araceli Cabezón de Diego. Alianza Música. Madrid: Alianza. Publicado originalmente en español en 1988. [[PDF]](biblio/Schaeffer_Pierre_Tratado_de_los_objetos_musicales.pdf)
+
+Schafer, R. Murray. 1984. *El rinoceronte en el aula*. Traducido por Ricardo de Gainza. Buenos Aires: Ricordi Americana. [[PDF]](biblio/schafer-el-rinoceronte-en-el-aula-r.-murray-schafer-.pdf)
 
 Schafer, R. Murray. 2013. *El paisaje sonoro y la afinación del mundo*. Traducido por Vanesa G. Cazorla. Barcelona: Intermedio. [[PDF]](biblio/schafer-2013-paisaje-sonoro.pdf)
 
