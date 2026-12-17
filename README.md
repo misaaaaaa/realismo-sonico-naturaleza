@@ -193,6 +193,13 @@ Publicación "onomatopeias" [PDF](./biblio/onomatopeias_2026-1.pdf)
 
 <https://clubsonorodeportivo.cl>
 
+#### modelo para la construcción de personajes
+
+![sonnenschein](./img/sonnenschein.png)
+
+> Isaza, Miguel. «Las esferas de Sonnenschein: un modelo psicoespacial de entrenamiento en la escucha y diseño de sonido | Hispasonic». Accedido 13 de diciembre de 2023. https://www.hispasonic.com/reportajes/esferas-sonnenschein-modelo-psicoespacial-entrenamiento-escucha-diseno-sonido/40978.
+
+
 ## bibliografía
 
 Barad, Karen. 2026. *Encontrarse con el universo a medio camino: la física cuántica y los enredamientos de materia y significado*. Traducido por Tomás Flores, Carolina Moreira, Daniela Céspedes, Joaquín Morales, Claudia Cáceres, Tamara Ojeda y Fernanda Zúñiga. Occursus. Ciudad Autónoma de Buenos Aires; Santiago: Editorial Cactus; Colectivo Pliegue. [[PDF]](biblio/barad-2026-encontrarse.pdf)
