@@ -186,7 +186,6 @@ EAR PIECE (1998)
 
 > Oliveros, Pauline. Anthology of Text Scores. Editado por Samuel Golter y Lawton Hall. With Brian Pertl. Deep Listening Publications, 2013.
 
-
 ![onomatopeias](https://www.clubsonorodeportivo.cl/aproximaciones-subacuaticas/img/proyecto/sesiones(creditos-sebastian-arriagada)/DSCF2993.webp)
 
 Publicación "onomatopeias" [PDF](./biblio/onomatopeias_2026-1.pdf)
@@ -199,6 +198,39 @@ Publicación "onomatopeias" [PDF](./biblio/onomatopeias_2026-1.pdf)
 
 > Isaza, Miguel. «Las esferas de Sonnenschein: un modelo psicoespacial de entrenamiento en la escucha y diseño de sonido | Hispasonic». Accedido 13 de diciembre de 2023. https://www.hispasonic.com/reportajes/esferas-sonnenschein-modelo-psicoespacial-entrenamiento-escucha-diseno-sonido/40978.
 
+### ejercicios
+
+introducción
+
+- respirar, escuchar 1 min
+- taparse los oídos 1 min
+- respirar, escuchar 1 min
+
+---
+
+ejercicios corporales
+
+- juego de manos
+- elegir un sonido despacio y reproducirlo al ritmo del corazón
+- buscar un sonido sostenido ejcutable con el cuerpo
+
+---
+
+fenomenológico
+
+- escuchar escribiendo una palabra por sonido
+- escuchar escribiendo una línea por sonido
+- escuchar dibujando con unx al centro
+- escuchar escribiendo de manera prosaica 
+
+---
+
+grabar con celular
+
+- caminata lenta
+- un minuto donde todo se sienta lejos
+- un minuto de un sonido cerca
+- un minuto de actividad propia
 
 ## bibliografía
 
