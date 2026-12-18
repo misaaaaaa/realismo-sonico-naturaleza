@@ -93,6 +93,10 @@ La naturaleza como multiplicidad vivaz
 
 <https://misaa.cc/projects/llluviametropolitana.html>
 
+### registri sesión 1
+
+<https://youtube.com/live/B70qMK2ta4c?feature=share>
+
 ## sesión 2 (18 dic)
 
 ### notas pendientes
@@ -231,6 +235,12 @@ grabar con celular
 - un minuto donde todo se sienta lejos
 - un minuto de un sonido cerca
 - un minuto de actividad propia
+
+### registro sesión 2
+
+parte1: <https://youtube.com/live/naxlDRhhADY?feature=share>
+
+parte2: <https://youtube.com/live/Kxdqb6xqSuc?feature=share>
 
 ## bibliografía
 
